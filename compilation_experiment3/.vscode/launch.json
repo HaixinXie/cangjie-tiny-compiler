@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Cangjie (CJNative): main.exe",
+      "program": "c:\\Users\\dell\\Desktop\\cangjie_test\\compliation_experiment\\compilation_experiment1\\src\\main.exe",
+      "request": "launch",
+      "type": "cangjieDebug",
+      "externalConsole": false,
+      "env": {},
+      "preLaunchTask": "cangjieDebug build task - P5GG3ZP02g"
+    }
+  ]
+}

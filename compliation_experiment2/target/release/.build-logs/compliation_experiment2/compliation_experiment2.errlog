@@ -1,0 +1,157 @@
+[33mwarning[0m: unused function:'ArithmeticOperationsLR0Test'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\LR0Test.cj:7:1:
+   [36m| [0m
+[36m7[0m  [36m| [0m  func ArithmeticOperationsLR0Test() {[0m
+   [36m| [0m [33m_[0m[33m^[0m
+[36m8[0m  [36m| [0m[33m|[0m   ArithmeticOperationsInit()[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m25[0m [36m| [0m[33m|[0m }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'isNULL'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\GrammarSymbol.cj:28:3:
+   [36m| [0m
+[36m28[0m [36m| [0m    func isNULL() {[0m
+   [36m| [0m [33m_[0m[33m__^[0m
+[36m29[0m [36m| [0m[33m|[0m     match(this) {[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m33[0m [36m| [0m[33m|[0m   }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m__^ unused function[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'i'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\LL1Test.cj:43:7:
+   [36m| [0m
+[36m43[0m [36m| [0m  for(i in 0..length){[0m
+   [36m| [0m      [33m^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'eliminateLeftRecursion'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\Production.cj:60:1:
+   [36m| [0m
+[36m60[0m [36m| [0m  func eliminateLeftRecursion(grammarSymbol: GrammarSymbol): Unit{[0m
+   [36m| [0m [33m_[0m[33m^[0m
+[36m61[0m [36m| [0m[33m|[0m   let new_grammarSymbol_name = grammarSymbol.name + "'"[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m84[0m [36m| [0m[33m|[0m }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'includeLeftRecursion'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\Production.cj:64:7:
+   [36m| [0m
+[36m64[0m [36m| [0m  var includeLeftRecursion = ArrayList<Production>()[0m
+   [36m| [0m      [33m^^^^^^^^^^^^^^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'noIncludeLeftRecursion'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\Production.cj:65:7:
+   [36m| [0m
+[36m65[0m [36m| [0m  var noIncludeLeftRecursion = ArrayList<Production>()[0m
+   [36m| [0m      [33m^^^^^^^^^^^^^^^^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'FIRST_test'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\LL1Test.cj:67:1:
+    [36m| [0m
+[36m67[0m  [36m| [0m  func FIRST_test() {[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m68[0m  [36m| [0m[33m|[0m   ArithmeticOperationsInit()[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m107[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'isLeftCommonFactor'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\Production.cj:99:1:
+    [36m| [0m
+[36m99[0m  [36m| [0m  func isLeftCommonFactor(nonTerminalSymbol: NonTerminalSymbol): Bool{[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m100[0m [36m| [0m[33m|[0m   let nonTerminalSymbol_production_length = nonTerminalSymbol.pProductionTable.size[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m113[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'FOLLOW_test'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\LL1Test.cj:110:1:
+    [36m| [0m
+[36m110[0m [36m| [0m  func FOLLOW_test() {[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m111[0m [36m| [0m[33m|[0m   ArithmeticOperationsInit()[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m129[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'TinyFirst'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\TinyTest.cj:215:1:
+    [36m| [0m
+[36m215[0m [36m| [0m  func TinyFirst(){[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m216[0m [36m| [0m[33m|[0m   TinyInit()[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m254[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'TinyFollow'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\TinyTest.cj:256:1:
+    [36m| [0m
+[36m256[0m [36m| [0m  func TinyFollow(){[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m257[0m [36m| [0m[33m|[0m   TinyInit()[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m274[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'TinyTest'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\TinyTest.cj:276:1:
+    [36m| [0m
+[36m276[0m [36m| [0m  func TinyTest(){[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m277[0m [36m| [0m[33m|[0m   TinyInit()[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m292[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'isSLR1Grammar'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\LR0.cj:339:1:
+    [36m| [0m
+[36m339[0m [36m| [0m  func isSLR1Grammar(dfa: DFA): Bool {[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m340[0m [36m| [0m[33m|[0m   for(itemSet in pItemSetTable){[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m356[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'printDFA'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment2\src\LR0.cj:390:1:
+    [36m| [0m
+[36m390[0m [36m| [0m  func printDFA(dfa: DFA) {[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m391[0m [36m| [0m[33m|[0m     // 打印起始项集[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m493[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+14 warnings generated, 14 warnings printed.

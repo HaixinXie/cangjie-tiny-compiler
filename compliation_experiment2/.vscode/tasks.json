@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cangjieDebugBuild",
+			"cmd": "D:\\cangjie\\bin\\cjc.exe",
+			"args": [
+				"-g",
+				"c:\\Users\\dell\\Desktop\\cangjie_test\\compliation_experiment\\compliation_experiment2\\src\\LR0.cj",
+				"-o",
+				"c:\\Users\\dell\\Desktop\\cangjie_test\\compliation_experiment\\compliation_experiment2\\src\\LR0.exe"
+			],
+			"label": "cangjieDebug build task - ARjW9AMi2w"
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+  "packageInformation": {
+    "compilation_experiment1": {
+      "rootPackageName": "compilation_experiment1",
+      "fileNameHash": "-9094445963263253624",
+      "timeStamp": 1746954936,
+      "buildFlag": true,
+      "exeName": "main",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "7637795773665215718",
+  "rootPackageName": "compilation_experiment1"
+}

@@ -1,0 +1,102 @@
+[33mwarning[0m: unused variable:'MAXCHILDREN'
+ [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\global.cj:8:7:
+  [36m| [0m
+[36m8[0m [36m| [0mconst MAXCHILDREN = 3[0m
+  [36m| [0m      [33m^^^^^^^^^^^ unused variable[0m
+  [36m| [0m
+  [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'comment'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\code.cj:10:18:
+   [36m| [0m
+[36m10[0m [36m| [0mfunc emitComment(comment : String) {[0m
+   [36m| [0m                 [33m^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'if' expression
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\main.cj:37:26:
+   [36m| [0m
+[36m37[0m [36m| [0m      if(NO_PARSE == TRUE) {[0m
+   [36m| [0m [33m_[0m[33m_________________________^[0m
+[36m38[0m [36m| [0m[33m|[0m         while(!isTokenTypeENDFILE(getToken())) {}[0m
+[36m39[0m [36m| [0m[33m|[0m     } else {[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m____^ unreachable block in 'if' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'while' expression
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\main.cj:38:48:
+   [36m| [0m
+[36m38[0m [36m| [0m        while(!isTokenTypeENDFILE(getToken())) {}[0m
+   [36m| [0m                                               [33m^^ unreachable block in 'while' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'i'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\util.cj:58:7:
+   [36m| [0m
+[36m58[0m [36m| [0m  var i = 0[0m
+   [36m| [0m      [33m^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'if' expression
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\main.cj:59:30:
+   [36m| [0m
+[36m59[0m [36m| [0m          if(NO_CODE == FALSE) {[0m
+   [36m| [0m [33m_[0m[33m_____________________________^[0m
+[36m60[0m [36m| [0m[33m|[0m             if(Error == FALSE) {[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m63[0m [36m| [0m[33m|[0m         }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m________^ unreachable block in 'if' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'if' expression
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\main.cj:60:32:
+   [36m| [0m
+[36m60[0m [36m| [0m              if(Error == FALSE) {[0m
+   [36m| [0m [33m_[0m[33m_______________________________^[0m
+[36m61[0m [36m| [0m[33m|[0m                 CodeGen(syntaxTree)[0m
+[36m62[0m [36m| [0m[33m|[0m             }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m____________^ unreachable block in 'if' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'dedent'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\util.cj:73:1:
+   [36m| [0m
+[36m73[0m [36m| [0m  func dedent() {[0m
+   [36m| [0m [33m_[0m[33m^[0m
+[36m74[0m [36m| [0m[33m|[0m   indentno -= 2[0m
+[36m75[0m [36m| [0m[33m|[0m }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'i'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\util.cj:78:7:
+   [36m| [0m
+[36m78[0m [36m| [0m  var i = 0[0m
+   [36m| [0m      [33m^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'i'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\util.cj:79:7:
+   [36m| [0m
+[36m79[0m [36m| [0m  for(i in 0..indentno) {[0m
+   [36m| [0m      [33m^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'i'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compliation_experiment4\src\util.cj:86:7:
+   [36m| [0m
+[36m86[0m [36m| [0m  var i : Int64[0m
+   [36m| [0m      [33m^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+11 warnings generated, 11 warnings printed.

@@ -1,0 +1,73 @@
+[33mwarning[0m: unused function:'test1'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compilation_experiment1\src\Test1.cj:3:1:
+   [36m| [0m
+[36m3[0m  [36m| [0m  func test1(): Unit {[0m
+   [36m| [0m [33m_[0m[33m^[0m
+[36m4[0m  [36m| [0m[33m|[0m     // 1. 生成基本 NFA，匹配字符 'a' [0m
+   [36m| [0m[33m|[0m ...[0m
+[36m55[0m [36m| [0m[33m|[0m }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'DTran'
+  [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compilation_experiment1\src\SubsetConstruction.cj:65:1:
+   [36m| [0m
+[36m65[0m [36m| [0m  func DTran(pNFA: Graph, currentStateSet: HashSet<Int64>, currentDriverChar: UInt32, driverType: DriverType): HashSet<Int64>{[0m
+   [36m| [0m [33m_[0m[33m^[0m
+[36m66[0m [36m| [0m[33m|[0m   var nextStateSet = move(pNFA, currentStateSet, currentDriverChar, driverType)[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m68[0m [36m| [0m[33m|[0m }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'test2'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compilation_experiment1\src\Test2.cj:101:1:
+    [36m| [0m
+[36m101[0m [36m| [0m  func test2(): Unit {[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m102[0m [36m| [0m[33m|[0m     let singleSymbolNFA = generateSpecialSymbolNFA()[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m118[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'printCharSetTable'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compilation_experiment1\src\CharSet.cj:164:1:
+    [36m| [0m
+[36m164[0m [36m| [0m  func printCharSetTable() {[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m165[0m [36m| [0m[33m|[0m   println("indexId segmentId fromChar toChar")[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m169[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'printAllCharSet'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compilation_experiment1\src\CharSet.cj:172:1:
+    [36m| [0m
+[36m172[0m [36m| [0m  func printAllCharSet() {[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m173[0m [36m| [0m[33m|[0m   println("indexId segmentId fromChar toChar")[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m177[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'zeroOrOne'
+   [36m==>[0m C:\Users\dell\Desktop\cangjie_test\compliation_experiment\compilation_experiment1\src\Graph.cj:366:1:
+    [36m| [0m
+[36m366[0m [36m| [0m  func zeroOrOne(pNFA: Graph): Graph{[0m
+    [36m| [0m [33m_[0m[33m^[0m
+[36m367[0m [36m| [0m[33m|[0m   let graphId = getNewGraphId()[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m435[0m [36m| [0m[33m|[0m }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m^ unused function[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+6 warnings generated, 6 warnings printed.
